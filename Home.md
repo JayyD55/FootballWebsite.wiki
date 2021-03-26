@@ -6,10 +6,10 @@ We are making a FootballClub website using MVC(Model View Controller) Project wh
 
 Roles 
 1. Sneh - System Analysist 
-2.Semin - System Analysist 
-3.Joshua - System Analysist 
-4.Philip - System Developer
-5.Jessica - System Developer
+2. Semin - System Analysist 
+3. Joshua - System Analysist 
+4. Philip - System Developer
+5. Jessica - System Developer
 
 System - Football Club
 
